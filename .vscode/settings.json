@@ -1,0 +1,18 @@
+{
+  "python.defaultInterpreterPath": "python",
+  "python.terminal.activateEnvironment": true,
+  "python.terminal.activateEnvInCurrentTerminal": true,
+  "terminal.integrated.profiles.windows": {
+    "PowerShell (ldw)": {
+      "path": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+      "args": [
+        "-NoExit",
+        "-Command",
+        "conda activate ldw"
+      ]
+    }
+  },
+  "terminal.integrated.defaultProfile.windows": "PowerShell (ldw)",
+  "jupyter.kernels.excludePythonEnvironments": [],
+  "jupyter.jupyterServerType": "local"
+}

@@ -1,0 +1,15 @@
+{
+  "python.defaultInterpreterPath": "D:\\anaconda\\envs\\fuxian\\python.exe",
+  "python.terminal.activateEnvironment": true,
+  "terminal.integrated.defaultProfile.windows": "PowerShell (fuxian)",
+  "terminal.integrated.profiles.windows": {
+    "PowerShell (fuxian)": {
+      "path": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+      "args": [
+        "-NoExit",
+        "-Command",
+        "& 'D:\\anaconda3\\shell\\condabin\\conda-hook.ps1'; conda activate fuxian"
+      ]
+    }
+  }
+}
