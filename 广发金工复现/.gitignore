@@ -1,0 +1,9 @@
+# 数据与训练产物：体积大，不入库
+data/
+artifacts/
+
+# 原始网页（约 8 MB，可由文章链接重新抓取；正文与 OCR 已保留为 txt）
+articles/raw_*.html
+
+# 本地密钥（严禁入库）
+.tushare_token

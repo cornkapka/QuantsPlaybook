@@ -29,3 +29,6 @@ C-择时类/相对旋转图RRG行业轮动/data/*
 !C-择时类/相对旋转图RRG行业轮动/data/*.csv
 !C-择时类/相对旋转图RRG行业轮动/data/ETF基础信息.xlsx
 !C-择时类/相对旋转图RRG行业轮动/data/说明.md
+
+# 本地密钥：Tushare token（勿入库）
+.tushare_token
